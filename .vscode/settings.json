@@ -1,0 +1,32 @@
+{
+    "[sql]": {
+        "editor.quickSuggestions": {
+            "comments": false,
+            "other": true,
+            "strings": false
+        },
+        "editor.suggest.showKeywords": true,
+        "editor.suggest.showFunctions": true,
+        "editor.suggest.showSnippets": true,
+        "editor.suggest.showWords": true,
+        "editor.wordBasedSuggestions": "matchingDocuments",
+        "editor.suggestOnTriggerCharacters": true,
+        "editor.snippetSuggestions": "bottom",
+        "editor.tabCompletion": "on"
+    },
+    "sqltools.completionLanguages": [
+        "sql"
+    ],
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "customer_segmentation_olist",
+            "database": "customer_segmentation_olist",
+            "username": "postgres"
+        }
+    ]
+}
